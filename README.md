@@ -16,10 +16,15 @@ photos are kept in `backend/uploads/`.
 
 See [backend/README.md](backend/README.md) for API and storage details.
 
-## Deploy to Render
+## Run with Docker
 
-The repository includes a Render Blueprint in `render.yaml`. In Render, choose
-**New → Blueprint**, connect this GitHub repository, and deploy the `ce-form`
-service. The Blueprint builds and runs the backend and attaches a persistent
-disk for inspection records and photos. The configured Starter plan and disk
-may incur hosting charges.
+From the repository root, build and start the app with Docker Compose:
+
+```sh
+docker compose up --build -d
+```
+
+Open [http://localhost:3000](http://localhost:3000). Stop it with
+`docker compose down`; the named `inspection-data` volume preserves records and
+photos across container restarts. To remove the data as well, run
+`docker compose down -v`.

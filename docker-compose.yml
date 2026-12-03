@@ -1,0 +1,11 @@
+services:
+  ce-form:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - inspection-data:/var/data
+    restart: unless-stopped
+
+volumes:
+  inspection-data:

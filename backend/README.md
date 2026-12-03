@@ -12,7 +12,6 @@ Submissions are stored in `data/inspections.json`. Uploaded photos are stored
 separately in `uploads/` using generated filenames and are not exposed as static
 files. Photos are limited to 10 MB and checked for supported image signatures.
 
-For deployment, the repository's `render.yaml` configures a Render web service
-with a persistent disk. `DATA_DIRECTORY` and `UPLOADS_DIRECTORY` override the
-local storage locations; leave them unset for local development. The JSON store
-is intended for a single server process, not a multi-instance service.
+`DATA_DIRECTORY` and `UPLOADS_DIRECTORY` can override the local storage
+locations; leave them unset for local development. The JSON store is intended
+for a single server process, not a multi-instance service.
