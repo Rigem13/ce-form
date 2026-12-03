@@ -12,7 +12,6 @@ RUN npm ci --omit=dev
 COPY backend/ ./
 COPY frontend/ /app/frontend/
 
-VOLUME ["/var/data"]
 EXPOSE 3000
 
 CMD ["npm", "start"]
